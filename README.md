@@ -72,6 +72,28 @@ SPARK has four roles, and the middleware keeps each one in its own lane. Try to 
 - Auth: `bcryptjs` + `jose` / `jsonwebtoken` session cookie, role-based middleware 
 - Charts: **Recharts** 
 - Reports: `jspdf`, `jspdf-autotable`, `html2canvas`, `xlsx` 
+- CI/CD & Containers: **GitHub Actions** (`.github/workflows/ci.yml`), **Docker**, **Vercel**
+
+---
+
+## Getting Started Locally (Without Docker)
+
+```bash
+git clone https://github.com/malvintanurjaya168-lab/SPARK.git
+cd SPARK
+npm install
+```
+
+Create a `.env` file in the project root with your Supabase credentials (`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`), then run:
+
+```bash
+npm run dev      # Development server at http://localhost:3000
+npm run build    # Production build
+npm start        # Run production server
+npm run lint     # ESLint check
+```
+
+> Every push or pull request to `main` automatically triggers the **SPARK CI Pipeline** in GitHub Actions (`.github/workflows/ci.yml`) to verify TypeScript (`tsc --noEmit`), production build (`npm run build`), and startup health.
 
 ---
 
@@ -88,7 +110,6 @@ SPARK has four roles, and the middleware keeps each one in its own lane. Try to 
 ```bash
 git clone https://github.com/malvintanurjaya168-lab/SPARK.git
 cd SPARK
-git checkout chore/dockerize-project
 ```
 
 **2.2. Get the environment file**
@@ -132,7 +153,7 @@ docker logs spark-container
 **5.3. Verify functionality in the browser**
 1. Open http://localhost:3000. You'll be redirected to the login page.
 2. Log in using the **Login / Masuk** button.
-3. Confirm you reach the Administrator Dashboard and that the **Database System** widget shows an **Active** status.
+3. Confirm you reach your role dashboard (e.g., Portal Kesiswaan, Guru, Siswa, or Admin Pembina Asrama) and that student data loads properly.
 
 **5.4. (Optional) Quick database check from the terminal**
 ```bash
@@ -176,7 +197,6 @@ docker build -t isapmd/spark:week6 .
 docker run -d --name spark-container -p 3000:3000 --env-file .env isapmd/spark:week6
 ```
 
-### 8. Troubleshooting
 ### 8. Troubleshooting
 
 **Docker daemon not reachable** (`Cannot connect to the Docker daemon` / `error during connect`)
