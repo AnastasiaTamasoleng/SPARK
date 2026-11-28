@@ -127,7 +127,7 @@ function SetupPasswordForm() {
         <div className="flex justify-center mb-4">
           <div className="w-16 h-16 rounded-full border-4 border-[#1B2A4A] flex items-center justify-center overflow-hidden bg-white">
             <img 
-              src="/Logo Spark_New.png" 
+              src="/Logo SPARK_New.png" 
               alt="SPARK Logo" 
               className="w-full h-full object-cover"
             />

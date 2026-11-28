@@ -1,0 +1,1343 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 6407
+>>
+stream
+0.200025 w
+0 G
+BT
+/F10 14 Tf
+16.0999999999999979 TL
+0 g
+160.5099999999999341 785.8899999999999864 Td
+(SPARK \(Student Progress & Reward Keeper\)) Tj
+ET
+BT
+/F10 14 Tf
+16.0999999999999979 TL
+0 g
+212.5199999999999818 765.8899999999999864 Td
+(Release Notes — Version 1.0) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+56. 737.8899999999999864 Td
+(Application Name:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+157.5999999999999943 737.8899999999999864 Td
+(SPARK — Student Progress & Reward Keeper) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+56. 719.8899999999999864 Td
+(Target Institution:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+154.960000000000008 719.8899999999999864 Td
+(SMA Presiden) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+56. 701.8899999999999864 Td
+(Release Version:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+145.1200000000000045 701.8899999999999864 Td
+(v1.0 \(Initial Production Release\)) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+56. 683.8899999999999864 Td
+(Release Date:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+130.3600000000000136 683.8899999999999864 Td
+(November 27, 2026) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+56. 665.8899999999999864 Td
+(Platform & Stack:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+155.1999999999999886 665.8899999999999864 Td
+(Next.js 16 \(App Router, Turbopack\), React 19, TypeScript, Tailwind CSS 4,) Tj
+T* (shadcn/ui, Supabase \(PostgreSQL\)) Tj
+ET
+0.16 G
+0.75 w
+56. 627.8899999999999864 m
+539.2799999999999727 627.8899999999999864 l
+S
+BT
+/F10 13 Tf
+14.9499999999999993 TL
+0 g
+56. 601.8899999999999864 Td
+(1. Overview) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+56. 579.8899999999999864 Td
+(SPARK v1.0 marks the first production-ready release of the Student Progress & Reward Keeper web) Tj
+T* (application developed for SMA Presiden. The system is designed to digitize and centralize student) Tj
+T* (discipline monitoring, positive achievement rewards, and behavioral reporting across school and) Tj
+T* (dormitory environments.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+56. 509.8899999999999864 Td
+(By connecting four distinct user roles—Students \(Siswa\), Teachers \(Guru\), Dormitory Supervisors) Tj
+T* (\(Admin Pembina Asrama\), and Student Affairs \(Kesiswaan\)—into a single unified platform,) Tj
+T* (SPARK replaces manual spreadsheet tracking with real-time point calculations, structured approval) Tj
+T* (workflows, interactive analytics, and automated PDF/Excel reporting.) Tj
+ET
+BT
+/F10 13 Tf
+14.9499999999999993 TL
+0 g
+56. 431.8899999999999864 Td
+(2. Features) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+56. 405.8899999999999864 Td
+(2.1 Authentication, Security & Role-Based Access Control \(RBAC\)) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 385.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 385.8899999999999864 Td
+(Role-Based Route Protection:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+237.1999999999999886 385.8899999999999864 Td
+(Enforces strict access boundaries via Next.js middleware) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 369.8899999999999864 Td
+(across four dedicated portals: /siswa, /guru, /admin-pembina-asrama, and /kesiswaan.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 353.8899999999999864 Td
+(Unauthorized access attempts are automatically redirected to /login.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 333.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 333.8899999999999864 Td
+(Session & Password Security:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+237.6799999999999784 333.8899999999999864 Td
+(Implements bcryptjs password hashing and signed JWT session) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 317.8899999999999864 Td
+(cookies \(spark-session\) for secure authentication across client and API routes.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 297.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 297.8899999999999864 Td
+(First-Login Password Setup:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+232.6400000000000432 297.8899999999999864 Td
+(Accounts pre-created by administrators require students or staff to) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 281.8899999999999864 Td
+(configure their own password upon first sign-in through the /setup-password flow.) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+56. 257.8899999999999864 Td
+(2.2 Live Point Scoring & Status Classification) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 237.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 237.8899999999999864 Td
+(Base Point System:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+183.5600000000000023 237.8899999999999864 Td
+(Every student begins with a default baseline of 100 points) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 221.8899999999999864 Td
+(\(configurable via initial points management\). Violations deduct points while achievements) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 205.8899999999999864 Td
+(and positive contributions add points.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 185.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 185.8899999999999864 Td
+(Dynamic Status Badges:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+210.0799999999999841 185.8899999999999864 Td
+(Automatically classifies student standing into four clear thresholds:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 169.8899999999999864 Td
+(Excellent \(85+ points\), Good \(75–84 points\), Warning \(60–74 points\), and Critical \(below 60) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 153.8899999999999864 Td
+(points, highlighted with a pulsing red indicator\).) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 133.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 133.8899999999999864 Td
+(Location-Tagged Logging:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+220.5200000000000102 133.8899999999999864 Td
+(Every point entry is categorized by where the event) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 117.8899999999999864 Td
+(occurred—Sekolah \(school\), Asrama \(dormitory\), or Luar \(outside campus\)—to support) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 101.8899999999999864 Td
+(targeted supervision.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+270.5799999999999841 30. Td
+(Page 1 of 3) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 7703
+>>
+stream
+0.75 w
+0.16 G
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+56. 785.8899999999999864 Td
+(2.3 Portal-Specific Capabilities) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 765.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 765.8899999999999864 Td
+(Student Portal \(/siswa\):) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+206.120000000000033 765.8899999999999864 Td
+(Students can view their current point score, status badge,) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 749.8899999999999864 Td
+(progress bar, full chronological point history \(/siswa/riwayat\), available reward catalog) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 733.8899999999999864 Td
+(\(/siswa/reward\), and personal profile \(/siswa/profil\).) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 713.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 713.8899999999999864 Td
+(Teacher Portal \(/guru\):) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+204.0800000000000125 713.8899999999999864 Td
+(Teachers can log student violations or rewards \(/guru/input\), review) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 697.8899999999999864 Td
+(their submitted records \(/guru/riwayat\), and monitor homeroom students through the dedicated) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 681.8899999999999864 Td
+(Wali Kelas view \(/guru/wali-kelas\).) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 661.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 661.8899999999999864 Td
+(Dormitory Supervisor Portal \(/admin-pembina-asrama\):) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+375.0799999999999272 661.8899999999999864 Td
+(Dormitory staff can access a tailored) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 645.8899999999999864 Td
+(dashboard, record dormitory-related point entries \(/admin-pembina-asrama/input\), and generate) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 629.8899999999999864 Td
+(dormitory reports \(/admin-pembina-asrama/laporan\).) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 609.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 609.8899999999999864 Td
+(Student Affairs Portal \(/kesiswaan\):) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+269.4800000000000182 609.8899999999999864 Td
+(Provides full administrative oversight, including a live) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 593.8899999999999864 Td
+(summary dashboard, direct point entry \(/kesiswaan/input\), request validation) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 577.8899999999999864 Td
+(\(/kesiswaan/validasi\), editable point categories \(/kesiswaan/kategori\), user management) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 561.8899999999999864 Td
+(\(/kesiswaan/pengguna\), bulk initial point updates \(/kesiswaan/poin-awal\), activity logs) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 545.8899999999999864 Td
+(\(/kesiswaan/aktivitas\), student leaderboard rankings \(/kesiswaan/peringkat\), and semester) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 529.8899999999999864 Td
+(configuration \(/kesiswaan/semester\).) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+56. 505.8899999999999864 Td
+(2.4 Validation Workflow, Analytics & Reporting) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 485.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 485.8899999999999864 Td
+(Point Request Approval Workflow:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+266.6000000000000227 485.8899999999999864 Td
+(Entries submitted as pending requests in the) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 469.8899999999999864 Td
+(point_requests table can be reviewed by Kesiswaan and either approved or rejected with) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 453.8899999999999864 Td
+(an explicit rejection reason.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 433.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 433.8899999999999864 Td
+(Interactive Location Analytics:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+244.6400000000000432 433.8899999999999864 Td
+(Integrates Recharts visualizations across dashboards and report) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 417.8899999999999864 Td
+(pages to break down behavioral trends by location \(school, dormitory, outside school\).) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 397.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 397.8899999999999864 Td
+(Single-Active-Semester Enforcement:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+277.0400000000000205 397.8899999999999864 Td
+(Database-level unique indexing guarantees that only one) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 381.8899999999999864 Td
+(academic semester is active at any time, ensuring clean historical separation of point logs.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 361.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 361.8899999999999864 Td
+(Bulk Import & Multi-Format Export:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+279.6800000000000068 361.8899999999999864 Td
+(Supports bulk importing student and staff accounts from) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 345.8899999999999864 Td
+(Excel \(.xlsx\) spreadsheets, as well as exporting class summaries, chart snapshots, and) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 329.8899999999999864 Td
+(individual student reports to Excel and PDF \(via jsPDF, jspdf-autotable, and html2canvas\).) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 309.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 309.8899999999999864 Td
+(UI/UX & Database Keep-Alive:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+247.1599999999999682 309.8899999999999864 Td
+(Features a responsive desktop sidebar, mobile bottom) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 293.8899999999999864 Td
+(navigation bar, an interactive particle canvas background, and a /api/keep-alive endpoint to) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 277.8899999999999864 Td
+(prevent Supabase free-tier database hibernation.) Tj
+ET
+BT
+/F10 13 Tf
+14.9499999999999993 TL
+0 g
+56. 249.8899999999999864 Td
+(3. Fixes) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 227.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 227.8899999999999864 Td
+(Merge Conflict Resolution:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+224.7199999999999989 227.8899999999999864 Td
+(Resolved Git merge conflict markers in) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 211.8899999999999864 Td
+(src/app/admin-pembina-asrama/laporan/page.tsx and src/app/kesiswaan/laporan/page.tsx) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 195.8899999999999864 Td
+(that previously prevented TypeScript compilation.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 175.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 175.8899999999999864 Td
+(Report Export Build Fixes:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+224.960000000000008 175.8899999999999864 Td
+(Removed references to undefined filter variables) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 159.8899999999999864 Td
+(\(mostCommonCase and recentCase\) inside the report export handlers in) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 143.8899999999999864 Td
+(src/app/kesiswaan/laporan/page.tsx and src/app/admin-pembina-asrama/laporan/page.tsx,) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 127.8899999999999864 Td
+(restoring clean production builds.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+270.5799999999999841 30. Td
+(Page 2 of 3) Tj
+ET
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 5759
+>>
+stream
+0.75 w
+0.16 G
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 785.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 785.8899999999999864 Td
+(Visual Background & Theme Alignment:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+296.2400000000000091 785.8899999999999864 Td
+(Updated src/app/globals.css and) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 769.8899999999999864 Td
+(src/components/interactive-background.tsx from a muted grey-blue gradient to a luminous) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 753.8899999999999864 Td
+(ice-slate palette \(#F6F8FC to #E3EAF4\) with refined particle opacity to match SPARK's) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 737.8899999999999864 Td
+(primary navy \(#1B2A4A\) and royal blue \(#3F5CCF\) branding.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 717.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 717.8899999999999864 Td
+(Production Build & TypeScript Verification:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+313.5199999999999818 717.8899999999999864 Td
+(Validated the entire codebase with npx tsc) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 701.8899999999999864 Td
+(--noEmit \(0 errors\) and npm run build \(Next.js 16.2.10 Turbopack\), confirming successful) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 685.8899999999999864 Td
+(static and dynamic generation across all 44 application routes.) Tj
+ET
+BT
+/F10 13 Tf
+14.9499999999999993 TL
+0 g
+56. 657.8899999999999864 Td
+(4. Known Issues & Limitations) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 635.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 635.8899999999999864 Td
+(Supabase Free-Tier Cold Start Latency:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+290.7200000000000273 635.8899999999999864 Td
+(If hosted on a Supabase free-tier project, initial) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 619.8899999999999864 Td
+(database queries after extended periods of inactivity may experience brief cold-start) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 603.8899999999999864 Td
+(delays. The /api/keep-alive endpoint helps mitigate this during active hours.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 583.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 583.8899999999999864 Td
+(Next.js 16 Middleware Deprecation Warning:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+319.2800000000000296 583.8899999999999864 Td
+(During production builds, Next.js 16 emits a) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 567.8899999999999864 Td
+(deprecation notice recommending migration from the middleware.ts file convention to proxy.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 551.8899999999999864 Td
+(Role-based route protection remains fully operational in v1.0 and will be migrated in a future) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 535.8899999999999864 Td
+(update.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 515.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 515.8899999999999864 Td
+(Cloud Environment Variable Configuration:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+313.3999999999999773 515.8899999999999864 Td
+(Deploying to cloud platforms \(Vercel, Railway, or) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 499.8899999999999864 Td
+(Render\) requires manually configuring NEXT_PUBLIC_SUPABASE_URL,) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 483.8899999999999864 Td
+(NEXT_PUBLIC_SUPABASE_ANON_KEY, and SUPABASE_SERVICE_ROLE_KEY in the) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 467.8899999999999864 Td
+(hosting dashboard.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 447.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 447.8899999999999864 Td
+(Docker Production Entrypoint:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+246.3200000000000216 447.8899999999999864 Td
+(The included Dockerfile currently defaults to CMD ["npm",) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 431.8899999999999864 Td
+("run", "dev"] for local container testing. For containerized production deployments, it should) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 415.8899999999999864 Td
+(be updated to run npm run build and npm start, with secrets passed via runtime environment) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 399.8899999999999864 Td
+(variables rather than hardcoded in the image.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+66. 379.8899999999999864 Td
+(•) Tj
+ET
+BT
+/F10 12 Tf
+13.7999999999999989 TL
+0 g
+80. 379.8899999999999864 Td
+(JWT Secret Configuration:) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+225.9200000000000159 379.8899999999999864 Td
+(A default JWT_SECRET constant is currently defined in) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 363.8899999999999864 Td
+(src/lib/constants.ts. For hardened production security, this should be externalized into a) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+80. 347.8899999999999864 Td
+(server-side environment variable.) Tj
+ET
+BT
+/F10 13 Tf
+14.9499999999999993 TL
+0 g
+56. 319.8899999999999864 Td
+(5. Deployment & Verification Summary) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+56. 297.8899999999999864 Td
+(SPARK v1.0 has passed full TypeScript type checking and Next.js production compilation. Prior to) Tj
+T* (go-live, administrators should execute database-schema.sql \(and any incremental scripts in) Tj
+T* (migrations/\) in the Supabase SQL Editor, seed the initial Kesiswaan account, configure environment) Tj
+T* (variables on the hosting provider, and verify login access across all four user roles.) Tj
+ET
+BT
+/F9 12 Tf
+13.7999999999999989 TL
+0 g
+270.5799999999999841 30. Td
+(Page 3 of 3) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R ]
+/Count 3
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 9 0 R
+/F2 10 0 R
+/F3 11 0 R
+/F4 12 0 R
+/F5 13 0 R
+/F6 14 0 R
+/F7 15 0 R
+/F8 16 0 R
+/F9 17 0 R
+/F10 18 0 R
+/F11 19 0 R
+/F12 20 0 R
+/F13 21 0 R
+/F14 22 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+23 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261127180648+07'00')
+>>
+endobj
+24 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 25
+0000000000 65535 f 
+0000020451 00000 n 
+0000022284 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000006611 00000 n 
+0000006748 00000 n 
+0000014503 00000 n 
+0000014640 00000 n 
+0000020520 00000 n 
+0000020645 00000 n 
+0000020776 00000 n 
+0000020910 00000 n 
+0000021048 00000 n 
+0000021172 00000 n 
+0000021301 00000 n 
+0000021433 00000 n 
+0000021569 00000 n 
+0000021697 00000 n 
+0000021824 00000 n 
+0000021953 00000 n 
+0000022086 00000 n 
+0000022188 00000 n 
+0000022536 00000 n 
+0000022622 00000 n 
+trailer
+<<
+/Size 25
+/Root 24 0 R
+/Info 23 0 R
+/ID [ <15E8B4C1625C418809CC81619E4F235B> <15E8B4C1625C418809CC81619E4F235B> ]
+>>
+startxref
+22726
+%%EOF

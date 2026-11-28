@@ -49,7 +49,7 @@ export function Sidebar({ items, title }: SidebarProps) {
       <div className="flex h-20 shrink-0 items-center px-6 bg-gradient-to-r from-[#1B2A4A] to-[#2D4A6F]">
         <div className="flex items-center gap-3">
           <img 
-            src="/Logo Spark_New.png" 
+            src="/Logo SPARK_New.png" 
             alt="SPARK Logo" 
             className="h-12 w-12 object-cover rounded-full border-2 border-white/30"
           />
@@ -114,7 +114,7 @@ export function Sidebar({ items, title }: SidebarProps) {
         </Button>
         <div className="flex flex-1 gap-x-4 self-stretch lg:gap-x-6 justify-end items-center">
           <img 
-            src="/Logo Spark_New.png" 
+            src="/Logo SPARK_New.png" 
             alt="SPARK Logo" 
             className="h-10 w-10 object-cover rounded-full border-2 border-[#3F5CCF]/30"
           />

@@ -48,7 +48,7 @@ export default function SiswaLayout({
         <div className="flex h-20 shrink-0 items-center px-6 bg-gradient-to-r from-[#1B2A4A] to-[#2D4A6F]">
           <div className="flex items-center gap-3">
             <img 
-              src="/Logo Spark_New.png" 
+              src="/Logo SPARK_New.png" 
               alt="SPARK Logo" 
               className="h-12 w-12 object-cover rounded-full border-2 border-white/30"
             />
@@ -102,7 +102,7 @@ export default function SiswaLayout({
       {/* Mobile Top Header */}
       <div className="md:hidden sticky top-0 z-40 flex h-20 shrink-0 items-center justify-between border-b border-[#E2E8F0] bg-white px-4 shadow-sm">
         <img 
-          src="/Logo Spark_New.png" 
+          src="/Logo SPARK_New.png" 
           alt="SPARK Logo" 
           className="h-10 w-10 object-cover rounded-full border-2 border-[#3F5CCF]/30"
         />
