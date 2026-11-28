@@ -121,8 +121,6 @@ export default function LaporanDanExport() {
       if (selectedSemester !== 'all') url += `&semester_id=${selectedSemester}`;
       if (selectedStatus !== 'all') url += `&status=${selectedStatus}`;
       if (location !== 'all') url += `&location=${encodeURIComponent(location)}`;
-      if (mostCommonCase !== 'all') url += `&most_common_case=${encodeURIComponent(mostCommonCase)}`;
-      if (recentCase !== 'all') url += `&recent_case=${encodeURIComponent(recentCase)}`;
 
       window.open(url, '_blank');
       toast.success(`Berhasil mengunduh file ${format.toUpperCase()}`);

@@ -157,8 +157,6 @@ export default function AdminPembinaAsramaLaporan() {
       if (filterStatus && filterStatus !== 'all') url += `&status=${filterStatus}`;
       if (selectedSemester !== 'all') url += `&semester_id=${selectedSemester}`;
       if (filterLocation && filterLocation !== 'all') url += `&location=${encodeURIComponent(filterLocation)}`;
-      if (mostCommonCase && mostCommonCase !== 'all') url += `&most_common_case=${encodeURIComponent(mostCommonCase)}`;
-      if (recentCase && recentCase !== 'all') url += `&recent_case=${encodeURIComponent(recentCase)}`;
       
       window.open(url, '_blank');
       toast.success(`Berhasil mengunduh file ${format.toUpperCase()}`);
