@@ -78,6 +78,8 @@ SPARK has four roles, and the middleware strictly keeps each one in their own la
 - **Role-based dashboards** with Recharts visualizations broken down by location (school / dorm / outside)
 - **Point input** — log a violation or reward in a few clicks
 - **Validation workflow** — entries go through *pending → approved/rejected* by Kesiswaan, with reasons on rejections
+- **Attendance management (*Absensi & Kehadiran*)** — teachers record class attendance (`/guru/absensi`) with automatic `-2` point requests for *alpha* absences, students view their attendance history (`/siswa/kehadiran`), and Kesiswaan gets full attendance summaries with PDF/Excel exports (`/kesiswaan/absensi`)
+- **Critical point alert** — students with Critical status (< 60 points) receive a popup warning once per login session
 - **Student rankings** (*Peringkat*) — a live leaderboard across the school
 - **Location tagging** — every entry is tagged `sekolah`, `asrama`, or `luar`
 - **Semester management** — one active semester at a time, enforced at the database level
@@ -261,7 +263,7 @@ Every push or pull request to `main` runs the **SPARK CI Pipeline** automaticall
 
 ## Live Application
 
-Deployed on **Vercel** → [https://spark-psi-five.vercel.app](https://spark-psi-five.vercel.app)
+Deployed on **Vercel** → [https://spark-rho-seven.vercel.app](https://spark-rho-seven.vercel.app)
 
 ---
 
