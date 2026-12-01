@@ -9,6 +9,7 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { toast } from 'sonner';
 import { ROLES } from '@/lib/constants';
 import { Eye, EyeOff } from 'lucide-react';
+import { CRITICAL_ALERT_STORAGE_KEY } from '@/components/critical-point-alert';
 
 export default function LoginPage() {
   const router = useRouter();
@@ -49,6 +50,7 @@ export default function LoginPage() {
       }
 
       toast.success('Login berhasil');
+      sessionStorage.removeItem(CRITICAL_ALERT_STORAGE_KEY);
       
       // Redirect based on role
       if (data.role === ROLES.KESISWAAN) {

@@ -9,6 +9,7 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { toast } from 'sonner';
 import { ROLES } from '@/lib/constants';
 import { Eye, EyeOff } from 'lucide-react';
+import { CRITICAL_ALERT_STORAGE_KEY } from '@/components/critical-point-alert';
 
 function SetupPasswordForm() {
   const router = useRouter();
@@ -95,6 +96,7 @@ function SetupPasswordForm() {
       }
 
       toast.success('Password berhasil dibuat. Mengalihkan...');
+      sessionStorage.removeItem(CRITICAL_ALERT_STORAGE_KEY);
       
       // Redirect based on role (should be siswa for imported users)
       if (data.role === ROLES.KESISWAAN) {

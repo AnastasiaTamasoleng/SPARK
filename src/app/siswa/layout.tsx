@@ -5,12 +5,14 @@ import { usePathname, useRouter } from 'next/navigation';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
-import { Home, History, LogOut, User } from 'lucide-react';
+import { Home, History, LogOut, User, CalendarCheck } from 'lucide-react';
 import { useEffect, useState } from 'react';
+import { CriticalPointAlert, CRITICAL_ALERT_STORAGE_KEY } from '@/components/critical-point-alert';
 
 const navItems = [
   { name: 'Beranda', href: '/siswa', icon: Home },
   { name: 'Riwayat', href: '/siswa/riwayat', icon: History },
+  { name: 'Kehadiran', href: '/siswa/kehadiran', icon: CalendarCheck },
   { name: 'Profil', href: '/siswa/profil', icon: User },
 ];
 
@@ -33,6 +35,7 @@ export default function SiswaLayout({
 
   const handleLogout = async () => {
     try {
+      sessionStorage.removeItem(CRITICAL_ALERT_STORAGE_KEY);
       await fetch('/api/auth/logout', { method: 'POST' });
       toast.success('Berhasil logout');
       router.push('/login');
@@ -115,6 +118,8 @@ export default function SiswaLayout({
       <main className="flex-1 pt-32 md:pt-8 md:ml-72 pb-6 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto w-full animate-in fade-in slide-in-from-bottom-4 duration-500">
         {children}
       </main>
+
+      <CriticalPointAlert />
 
       {/* Mobile Bottom Nav */}
       <div className="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-[#E2E8F0] flex justify-around items-center h-16 px-2 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
