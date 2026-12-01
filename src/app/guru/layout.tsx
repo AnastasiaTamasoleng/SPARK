@@ -1,11 +1,12 @@
 'use client';
 
 import { Sidebar } from '@/components/sidebar';
-import { LayoutDashboard, PenLine, History, Users } from 'lucide-react';
+import { LayoutDashboard, PenLine, History, Users, ClipboardCheck } from 'lucide-react';
 
 const sidebarItems = [
   { name: 'Dashboard Guru', href: '/guru', icon: LayoutDashboard },
   { name: 'Input Jurnal', href: '/guru/input', icon: PenLine },
+  { name: 'Input Absensi', href: '/guru/absensi', icon: ClipboardCheck },
   { name: 'Riwayat Catatan', href: '/guru/riwayat', icon: History },
   { name: 'Wali Kelas', href: '/guru/wali-kelas', icon: Users },
 ];

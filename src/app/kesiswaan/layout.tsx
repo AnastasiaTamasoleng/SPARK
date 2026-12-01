@@ -1,7 +1,7 @@
 'use client';
 
 import { Sidebar } from '@/components/sidebar';
-import { LayoutDashboard, Tags, Users, CalendarDays, FileText, CheckCircle } from 'lucide-react';
+import { LayoutDashboard, Tags, Users, CalendarDays, FileText, CheckCircle, CalendarCheck } from 'lucide-react';
 
 const sidebarItems = [
   { name: 'Dashboard', href: '/kesiswaan', icon: LayoutDashboard },
@@ -12,6 +12,7 @@ const sidebarItems = [
   { name: 'Aktivitas', href: '/kesiswaan/aktivitas', icon: FileText },
   { name: 'Semester', href: '/kesiswaan/semester', icon: CalendarDays },
   { name: 'Laporan', href: '/kesiswaan/laporan', icon: FileText },
+  { name: 'Absensi', href: '/kesiswaan/absensi', icon: CalendarCheck },
 ];
 
 export default function KesiswaanLayout({
